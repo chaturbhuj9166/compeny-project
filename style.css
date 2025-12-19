@@ -1,0 +1,318 @@
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* ================= SECTION ================= */
+.firstsection{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+}
+
+/* ================= HEAD ================= */
+.head{
+    padding: 20px;
+    text-align: center;
+}
+
+.firstsection samp{
+    font-weight: 900;
+    font-size: 26px;
+}
+
+.firstsection h2{ 
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+/* ================= IMAGE CONTAINER ================= */
+.images{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* ================= IMAGE BOX ================= */
+.firstimgBox{
+    width: 370px;
+
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.firstimgBox:hover{
+    transform: translateY(-5px);
+}
+
+
+
+.firstimgBox{
+    width: 370px;
+
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.firstimgBox img{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* ================= TEXT ================= */
+.firstimgBox span{
+    color: gold;
+    font-size: 14px;
+}
+
+.name1{
+    color: green;
+    font-weight: bold;
+}
+
+/* ================= FOOTER ================= */
+.Boxfotter{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.mainspan{
+    margin-top: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .images{
+        gap: 30px;
+    }
+
+    .firstimgBox{
+        width: 300px;
+    }
+
+    .firstsection h2{
+        font-size: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 425px) {
+    .firstsection samp{
+        font-size: 20px;
+    }
+
+    .firstsection h2{
+        font-size: 16px;
+    }
+
+    .images{
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .firstimgBox{
+        width: 90%;
+    }
+
+    .firstimgBox img{
+        height: 200px;
+    }
+}
+
+
+
+
+/* ================= SECOND SECTION ================= */
+
+.secsection{
+    width:100%;
+    padding:80px 5%;
+    display:flex;
+    gap:60px;
+    align-items:center;
+    background:#fff;
+}
+
+.imgbtn{
+width: 420px;
+height: 400px;
+display: flex;
+flex-direction: column;
+}
+
+.secimg img{
+    width:420px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+
+
+.btn button{
+     width: 420px;
+    padding:14px 30px;
+    border:none;
+   
+    background:#000;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn button:hover{
+    background:#333;
+}
+
+
+.sspart2{
+    max-width:600px;
+}
+
+.sectext h1{
+    font-size:28px;
+    margin:15px 0;
+}
+
+.sectext p{
+    margin:10px 0;
+    color:#555;
+}
+
+.sectext h3{
+    margin-top:20px;
+}
+.mainspan{
+    color: gold;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:900px){
+    .secsection{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .secimg img{
+        width:100%;
+        max-width:350px;
+    }
+
+    .btn{
+        position:static;
+        transform:none;
+        margin-top:15px;
+    }
+}
+
+@media (max-width:600px){
+    .head h2{
+        font-size:22px;
+    }
+
+    .sectext h1{
+        font-size:22px;
+    }
+}
+
+
+
+/*================part three =============*/
+
+
+.thsection{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  
+}
+
+/* IMAGE PART */
+.therdimg{
+height: 300px;
+    width: 45%;
+}
+
+.therdimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+}
+
+/* TEXT PART */
+.therdpartsec{
+    width: 45%;
+    min-height: 300px;
+    display: flex;              
+    flex-direction:column;
+    justify-content: center;
+   
+    text-align: left;
+    line-height: 25px;
+    padding: 30px;
+    background-color: black;
+    color: white;
+}
+.therdpartsec h1{
+    text-align: left;
+    padding-bottom: 10px;
+}
+/* BUTTONS WRAPPER */
+.thbtns{
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+/* BUTTON STYLE */
+.thbtns button{
+    width: 300px;
+    padding: 12px ;
+    background-color: purple;
+    color: white;
+    border: none;
+  
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.thbtns button:hover{
+    background-color: #6a0dad;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px){
+    .thsection{
+        flex-direction: column;
+    }
+
+    .therdimg,
+    .therdpartsec{
+        width: 100%;
+    }
+}
